@@ -17,6 +17,7 @@ const Home = () => {
           <p className="text-base sm:text-lg md:text-xl mb-8">
             A touch of Beauty and Sophistication
           </p>
+          <p> DUMEBI CHUKWU </p>
 
           <Link href="/urstyle">
             <button className="bg-pink-500 hover:bg-pink-600 transition duration-300 px-6 py-3 sm:px-8 rounded-full text-base sm:text-lg font-semibold shadow-lg">
@@ -86,6 +87,7 @@ const Home = () => {
               <strong>Complaints?</strong><br />
               Contact us on WhatsApp:<br />
               07089546734, 09021888651, 08076432118
+              Made by Dumebi Chukwu
             </p>
           </div>
         </div>
